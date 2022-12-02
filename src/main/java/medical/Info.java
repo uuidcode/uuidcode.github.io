@@ -9,5 +9,6 @@ import lombok.experimental.Accessors;
 @Accessors(chain = true)
 public class Info {
     private String name;
+    private String personName;
     private List<Person> personList;
 }
