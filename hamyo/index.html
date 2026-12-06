@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>로보로브스키 햄스터 관찰 케이지</title>
+    <style>html,body{background:#1b1814;height:100%;margin:0;font-family:-apple-system,BlinkMacSystemFont,Apple SD Gothic Neo,Noto Sans KR,sans-serif;overflow:hidden}#app{position:fixed;inset:0}#app canvas{touch-action:none;display:block}.vignette{pointer-events:none;background:radial-gradient(#0000 55%,#00000061 100%);position:fixed;inset:0}.panel{color:#f6efe4;-webkit-backdrop-filter:blur(10px);-webkit-user-select:none;user-select:none;background:#1a16128c;border:1px solid #ffffff14;border-radius:14px;max-width:290px;padding:14px 16px;position:fixed;top:16px;left:18px}.panel h1{letter-spacing:-.2px;margin:0 0 4px;font-size:15px;font-weight:650}.phead{align-items:center;gap:8px;display:flex}.phead h1{flex:1;margin:0}#panelToggle{padding:2px 8px;font-size:13px;line-height:1.2}.pbody{margin-top:6px}.panel.collapsed{padding:8px 10px}.panel.collapsed .pbody{display:none}.panel.collapsed h1{font-size:13px}.panel .sub{opacity:.65;margin-bottom:10px;font-size:11.5px}.status{align-items:center;gap:8px;margin-bottom:12px;font-size:13px;display:flex}.status .dot{background:#9be37a;border-radius:50%;width:8px;height:8px;animation:1.6s infinite pulse;box-shadow:0 0 8px #9be37a}@keyframes pulse{50%{opacity:.35}}.btns{flex-wrap:wrap;gap:6px;margin-bottom:12px;display:flex}button{font:inherit;color:#f6efe4;cursor:pointer;background:#ffffff1a;border:1px solid #ffffff24;border-radius:8px;padding:6px 10px;font-size:12px}button:hover{background:#ffffff2e}button.on{color:#2a1d0e;background:#e9b96e;border-color:#e9b96e}.help{opacity:.8;margin:0;padding-left:16px;font-size:11.5px;line-height:1.65}.help b{color:#ffd99c;font-weight:600}.timebox{background:#ffffff0d;border-radius:10px;margin-bottom:10px;padding:8px 9px 2px}.timerow{justify-content:space-between;margin-bottom:4px;font-size:14px;font-weight:600;display:flex}.btns.tiny{gap:4px;margin-bottom:6px}.btns.tiny button{padding:3px 7px;font-size:11.5px}#hamsters{flex-direction:column;gap:5px;margin-bottom:12px;display:flex}.hrow{cursor:pointer;border:1px solid #0000;border-radius:8px;grid-template-columns:10px 38px 1fr;align-items:center;gap:7px;padding:5px 8px;font-size:12.5px;display:grid}.hrow:hover{background:#ffffff0f}.hrow.sel{background:#e9b96e29;border-color:#e9b96e73}.hrow .dot{background:#9be37a;border-radius:50%;width:8px;height:8px;animation:1.6s infinite pulse;box-shadow:0 0 8px #9be37a}.hrow .st{opacity:.85;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}</style>
+    <script type="module" crossorigin src="/hamyo/assets/index-BJv84Ypm.js"></script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <div class="vignette"></div>
+    <div class="panel collapsed" id="panel">
+      <div class="phead"><h1>🐹 로보로브스키 관찰 케이지</h1><button id="panelToggle" title="패널 펼치기/접기">▸</button></div>
+      <div class="pbody">
+      <div class="sub">60 × 40 × 40 cm 유리 케이지 · 톱밥 10 cm</div>
+      <span id="status" hidden></span>
+      <div class="timebox">
+        <div class="timerow"><span id="clockText"></span><span id="foodText"></span><span id="weatherText"></span></div>
+        <div class="btns tiny">
+          <button id="lampBtn">💡 조명: 자동</button>
+        </div>
+        <div class="btns tiny">
+          <button data-weather="auto">자동</button><button data-weather="clear">☀️</button><button data-weather="cloudy">☁️</button><button data-weather="rain">🌧️</button><button data-weather="snow">❄️</button><button data-weather="storm">⛈️</button>
+        </div>
+      </div>
+      <div id="hamsters"></div>
+      <div class="btns">
+        <button id="follow">햄스터 따라가기</button>
+        <button id="zoomin">가까이 보기</button>
+        <button id="reset">시점 초기화</button>
+        <button id="tour">🎥 자동 시점</button>
+        <button id="feed">🍚 밥 채우기</button>
+        <button id="clean">🧹 똥 치우기</button>
+        <button id="sound">🔈 클릭하면 소리 켜짐</button>
+      </div>
+      </div>
+    </div>
+  </body>
+</html>
