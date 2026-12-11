@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-Tn_aLZ6g.js","./index-CP_7Zc66.js"])))=>i.map(i=>d[i]);
-import{l as e,s as t}from"./index-CP_7Zc66.js";var n=e(`SplashScreen`,{web:()=>t(()=>import(`./web-Tn_aLZ6g.js`).then(e=>new e.SplashScreenWeb),__vite__mapDeps([0,1]),import.meta.url)});export{n as SplashScreen};
