@@ -1,1 +1,0 @@
-import{c as e}from"./index-Cs77pmOa.js";var t=class extends e{async show(e){}async hide(e){}};export{t as SplashScreenWeb};
